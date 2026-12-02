@@ -95,4 +95,5 @@ Community `acs` is the minor (`25.1`). Enterprise `acs` is the full repository t
 - New component:
   1. Add a mapping in the right fetcher: `KEY_MAP` / `COMPOSE_IMAGE_MAP` (community), `IMAGE_MAP` / `ENV_KEY_MAP` / `QUAY_IMAGE` (enterprise).
   2. For Docker Hub images, add a `DOCKER_IMAGE` entry in `resolve-latest.js`. quay.io images carry their own `dockerImage` and need no entry.
+     In `fetch-community.js`, installer `.env` keys for quay.io images also need an `ENV_QUAY_IMAGE` entry (used by `CONTROL_CENTER_TAG`, from the 26.3 template).
   3. Add the key to `CATEGORIES` and `DISPLAY_NAMES` in `index.html`.

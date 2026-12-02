@@ -47,6 +47,13 @@ const KEY_MAP = {
   ACTIVEMQ_TAG:         'activeMQ',
   OPENSEARCH_TAG:       'opensearch',
   BATCH_INDEXER_TAG:    'elasticsearchIndexing',
+  CONTROL_CENTER_TAG:   'controlCenter',
+};
+
+// Components whose installer image is not on Docker Hub. resolve-latest.js reads
+// the registry from dockerImage for these (quay.io).
+const ENV_QUAY_IMAGE = {
+  controlCenter: 'quay.io/alfresco/alfresco-control-center',
 };
 
 // Search backends that are alternatives to each other from ACS 26.2.
@@ -182,6 +189,9 @@ async function main() {
     for (const [envKey, componentName] of Object.entries(KEY_MAP)) {
       if (env[envKey]) {
         components[componentName] = { base: env[envKey] };
+        if (ENV_QUAY_IMAGE[componentName]) {
+          components[componentName].dockerImage = ENV_QUAY_IMAGE[componentName];
+        }
       }
     }
 

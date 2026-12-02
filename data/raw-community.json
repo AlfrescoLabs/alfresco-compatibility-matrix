@@ -494,5 +494,42 @@
         "engine": "elasticsearch"
       }
     }
+  },
+  {
+    "acs": "26.3",
+    "edition": "community",
+    "components": {
+      "repository": {
+        "base": "26.3.0"
+      },
+      "share": {
+        "base": "26.3.0"
+      },
+      "contentApp": {
+        "base": "8.0.0"
+      },
+      "postgres": {
+        "base": "17.9"
+      },
+      "mariadb": {
+        "base": "11.3.2"
+      },
+      "transformEngine": {
+        "base": "5.5.0"
+      },
+      "activeMQ": {
+        "base": "6.2-jre17-rockylinux8"
+      },
+      "opensearch": {
+        "base": "2"
+      },
+      "elasticsearchIndexing": {
+        "base": "5.10.0"
+      },
+      "controlCenter": {
+        "base": "11.1.0-46020031360",
+        "dockerImage": "quay.io/alfresco/alfresco-control-center"
+      }
+    }
   }
 ]

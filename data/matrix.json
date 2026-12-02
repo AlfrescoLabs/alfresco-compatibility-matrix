@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-17T14:41:52.902Z",
+  "generated": "2026-12-02T08:36:31.046Z",
   "versions": [
     {
       "acs": "6.1",
@@ -50,7 +50,7 @@
         "search": {
           "base": "2.0.1",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -97,7 +97,7 @@
         "search": {
           "base": "2.0.2",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -144,7 +144,7 @@
         "search": {
           "base": "2.0.2.1",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -191,7 +191,7 @@
         "search": {
           "base": "2.0.3",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -238,7 +238,7 @@
         "search": {
           "base": "2.0.6",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -285,7 +285,7 @@
         "search": {
           "base": "2.0.8",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -332,7 +332,7 @@
         "search": {
           "base": "2.0.8.2",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -379,7 +379,7 @@
         "search": {
           "base": "2.0.9.1",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -426,7 +426,7 @@
         "search": {
           "base": "2.0.11",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -473,7 +473,7 @@
         "search": {
           "base": "2.0.14",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -520,7 +520,7 @@
         "search": {
           "base": "2.0.15",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -567,7 +567,7 @@
         "search": {
           "base": "2.0.16",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -614,7 +614,7 @@
         "search": {
           "base": "2.0.17",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -661,7 +661,7 @@
         "search": {
           "base": "2.0.18",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "share": {
@@ -737,7 +737,7 @@
         },
         "opensearch": {
           "base": "2",
-          "latest": "2.19.7",
+          "latest": "2.19.8",
           "dockerImage": "opensearchproject/opensearch"
         },
         "elasticsearchIndexing": {
@@ -750,6 +750,62 @@
           "engine": "elasticsearch",
           "latest": "8.17.10",
           "dockerImage": "elasticsearch"
+        }
+      }
+    },
+    {
+      "acs": "26.3",
+      "edition": "community",
+      "components": {
+        "repository": {
+          "base": "26.3.0",
+          "latest": "26.3.0",
+          "dockerImage": "alfresco/alfresco-content-repository-community"
+        },
+        "share": {
+          "base": "26.3.0",
+          "latest": "26.3.0",
+          "dockerImage": "alfresco/alfresco-share"
+        },
+        "contentApp": {
+          "base": "8.0.0",
+          "latest": "8.0.0",
+          "dockerImage": "alfresco/alfresco-content-app"
+        },
+        "postgres": {
+          "base": "17.9",
+          "latest": "17.9",
+          "dockerImage": "postgres"
+        },
+        "mariadb": {
+          "base": "11.3.2",
+          "latest": "11.3.2",
+          "dockerImage": "mariadb"
+        },
+        "transformEngine": {
+          "base": "5.5.0",
+          "latest": "5.5.0",
+          "dockerImage": "alfresco/alfresco-transform-core-aio"
+        },
+        "activeMQ": {
+          "base": "6.2-jre17-rockylinux8",
+          "latest": "6.2.10-jre17-rockylinux8",
+          "dockerImage": "alfresco/alfresco-activemq"
+        },
+        "opensearch": {
+          "base": "2",
+          "latest": "2.19.8",
+          "dockerImage": "opensearchproject/opensearch"
+        },
+        "elasticsearchIndexing": {
+          "base": "5.10.0",
+          "latest": "5.10.0",
+          "dockerImage": "alfresco/alfresco-elasticsearch-batch-indexing"
+        },
+        "controlCenter": {
+          "base": "11.1.0-46020031360",
+          "dockerImage": "quay.io/alfresco/alfresco-control-center",
+          "latest": "11.1.0-46020031360"
         }
       }
     },
@@ -770,7 +826,7 @@
         "search": {
           "base": "2.0.2.1",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "transformRouter": {
@@ -827,7 +883,7 @@
         "search": {
           "base": "2.0.4",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "transformRouter": {
@@ -884,7 +940,7 @@
         "search": {
           "base": "2.0.5.1",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "transformRouter": {
@@ -946,7 +1002,7 @@
         "search": {
           "base": "2.0.7",
           "engine": "solr6",
-          "latest": "2.0.23",
+          "latest": "2.0.24",
           "dockerImage": "alfresco/alfresco-search-services"
         },
         "transformRouter": {
@@ -1177,7 +1233,7 @@
         "elasticsearchIndexing": {
           "base": "5.1.0",
           "dockerImage": "quay.io/alfresco/alfresco-elasticsearch-live-indexing",
-          "latest": "5.1.1.2"
+          "latest": "5.10.0"
         },
         "activeMQ": {
           "base": "5.18-jre17-rockylinux8",
@@ -1501,7 +1557,7 @@
         "repository": {
           "base": "26.2.4",
           "dockerImage": "quay.io/alfresco/alfresco-content-repository",
-          "latest": "26.2.4"
+          "latest": "26.2.5"
         },
         "transformRouter": {
           "base": "4.4.5",
@@ -1521,7 +1577,7 @@
         "share": {
           "base": "26.2.4",
           "dockerImage": "quay.io/alfresco/alfresco-share",
-          "latest": "26.2.4"
+          "latest": "26.2.5"
         },
         "postgres": {
           "base": "17.9",
